@@ -1,0 +1,10 @@
+2020, Swimming, USA, Gold, 11
+2020, Swimming, Australia, Gold, 9
+2020, Swimming, Great Britain, Gold, 4
+2020, Athletics, USA, Gold, 7
+2020, Athletics, Jamaica, Gold, 4
+2020, Gymnastics, ROC, Gold, 4
+2020, Gymnastics, USA, Gold, 3
+2016, Swimming, USA, Gold, 16
+2016, Swimming, Australia, Gold, 3
+2016, Athletics, USA, Gold, 13
